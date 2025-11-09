@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kopiera text</title>
+  <style>
+    :root { --gap: 16px; }
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:780px;margin:40px auto;padding:0 var(--gap);line-height:1.55}
+    .card{border:1px solid #e5e5e5;border-radius:16px;padding:20px}
+    h1{font-size:1.6rem;margin:0 0 10px}
+    .muted{color:#555}
+    .btn{display:inline-block;padding:12px 18px;border-radius:999px;border:1px solid #ccc;font-weight:600;cursor:pointer;background:#fff}
+    .btn:active{transform:translateY(1px)}
+    textarea{width:100%;min-height:320px;margin-top:12px;padding:12px;border-radius:12px;border:1px solid #ccc;resize:vertical}
+    .row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+    .ok{color:#146c2e}
+    .warn{color:#a36700}
+    .err{color:#b00020}
+  </style>
+</head>
+<body>
+  <h1>Kopiera text</h1>
+  <p class="muted">Tryck på <strong>Kopiera</strong> och klistra sedan in där du vill.</p>
+
+  <div class="card">
+    <div class="row">
+      <button id="copyBtn" class="btn">Kopiera</button>
+      <span id="status" class="muted" role="status" aria-live="polite"></span>
+    </div>
+
+    <label for="source" class="muted" style="display:block;margin-top:12px">Text att kopiera (endast läsbar):</label>
+    <textarea id="source" readonly>
+Här kommer en längre text. Jag vill att du läser den och sedan frågar mig. Jag vill att du först ställer allmänna frågor som testar min förståelse. Ge mig inte svaret direkt, utan ställ ledande frågor om du ser att jag inte förstår. Ställ sedan mer detaljerade frågor. Ställ i slutet frågor som kräver reflektion och tvingar mig att dra slutsatser om det jag just läst. Syftet med quizet är att jag ska lära mig inför ett prov. Ställ en fråga i taget och gå vidare först när jag fått svaret på den frågan rätt. 
+
+ 
+
+Här är texten: 
+
+Jordens yttre krafter 
+
+Exogena/Yttre krafter: De krafter som formar jorden utifrån. Exogena krafter nöter ner berg och kullar. De får jordens yta att jämnas ut. 
+
+Erosion: Krafter som nöter ner jordskorpan och transporterar iväg det bortnötta materialet . Dessa krafter kan vara is, vind, värme, kyla och tyngdkraft . Landytan bryts ner av vågor och strömmande vatten, av is och kyla och av värme och vind. Vattnet tar med sig små partiklar, sandkorn och små bitar av berget från bergen, via floder ned till sjöar/hav. Sandkornen lägger sig sedan på botten av en sjö eller i havet. De spetsiga, höga bergen bryts på detta sätt långsamt ned till låga kullar. Olika typer av erosion skapar olika typer av landskap. 
+
+Vittring: När berg och sten bryts ner säger man att det vittrar. 
+
+Mekanisk Vittring: Krafter som får berg att spricka Exempelvis: 
+
+Frostsprängning & Temperatursprängning - Vatten rinner ned i sprickor och när det fryser till is behöver det mer plats, det utvidgar sig. Om det inte får plats kan kraften mot berget bli så stor att det sprängs. 
+
+Rotsprängning - Liknande kan ske när rötter letar sig ned mellan sprickor och långsamt växer. 
+
+När berget har vittrat kan andra exogena krafter, som erosion, föra iväg partiklarna och nöta ner berget. 
+
+Kemisk vittring: Orsakas av att ämnena I vattnet eller luften fräter sönder berg.  
+
+Vindens erosion: Vind kan också erodera landskapet och ta med sig sand och jord. Om det växer träd och växter på en plats bildar växternas rötter ett nät i jorden. Växternas rötter förhindrar alltså vindens erosion. 
+
+Abrasion: Den erosion som vågor och strömmar utför, att de nöter på landskapet de slår mot. Där vågor skavt över flera tusen år längst kalkstenskuster kan bilda klintar. 
+
+V-dal: Vatten kan skapa djupa dalgångar i jordytan genom erosion. Vattnet i en bäck rinner snabbt längs en skåra i berget, och vattnet tar med sig sand, grus, lera och små partiklar. För varje partikel som vattnet tar med sig blir skåran lite djupare. Bäcken gräver sig långsamt ner i landskapet, berget eroderar. Efter miljontals år har bäcken grävt ut en djup fåra, en ravin. Dalen har formen av ett V, och den kallas V-dal.  
+
+Meander: Nedanför berget flyter vattnet långsammare över slätten. Floden slingrar sig fram i kurvor. En sådan kurva kallas för en meander. I meandern rinner vattnet långsammast i innerkurvan. Där sjunker sand och slam till botten i avlagringar och bildar sediment. Men i ytterkurvorna rinner vattnet lite snabbare och tar med sig sand och jord från flodstranden och skär då in i stränderna. Detta kallas nipor och Stranden eroderar. Det gör att flodens kurvor blir större och större. Till slut bryter floden igenom stranden och då är flodens lopp är förändrat. 
+
+Delta: Ett delta kan bildas när en flod flyter ut i havet. Floden drar med sig grus, sand och jord. Havet stoppar floden, och gruset, sanden och jorden sjunker ner till botten, avlagras och bildar lager av sediment. Om tillräckligt mycket sediment samlas uppstår små öar vid flodens mynning. Det gör att en flod ibland delar upp sig i grenar just när den rinner ut i havet. Detta landområde med en samling öar vid en flodmynning kallas för ett delta. 
+
+Jordskred: En stor rörelse i jordtäcket som kommer utan förvarning kallas jordskred. Störst risk i lerområden när det regnar mycket , utan träd, som kan suga upp regn.  
+
+U-dal: Även fruset vatten eroderar jorden och formar landskapet. Till exempel vid en bergssluttning, där bäcken skurit ut en ravin. Om klimatet blir kallare, och vattnet fryser till is, bildas en glaciär i ravinen. Glaciären glider långsamt neråt genom dalen och gröper ur, eroderar dalen. I början har dalen formen av ett V, och den kallas V-dal. När isen rör sig genom dalen förändras den spetsiga V-formen. Nu blir den rundare och ser ut mer som ett U. Det är en U-dal. 
+
+Rundhäll: Isen som har legat ovanpå uppstickande bergknallar har slipat och gett dem en rundare form , dessa kallas för rundhällar. 
+
+Isräfflor: På rundhällarna finns ofta isräfflor som har bildats genom att stenar och block som har varit infrusna i isens botten har repat hällarna . Räfflorns riktning och form visar hur isen har rört sig.  
+
+Landhöjning: När isen fortfarande låg kvar pressade den ned jordskorpan . När isen sedan smälte började landet att resa sig igen. Landhöjningen är som störst där isen var som tjockast 
+
+Morän: Material som krossades av isens tyngd . Sveriges vanligaste jordart. Består av block, grus och sand . 
+
+Flyttblock: Stora stenblock som har transporterats med isen när den smälte . 
+
+Rullstensås: Bildades i isens smältvatten-tunnlar Uppbyggda av sten, grus och sand som följt med smältvattnet. När vattnets kraft har avtagit har materialet blivit liggande i långa åsar. 
+    </textarea>
+  </div>
+
+  <script>
+    const source = document.getElementById('source');
+    const copyBtn = document.getElementById('copyBtn');
+    const statusEl = document.getElementById('status');
+
+    async function copyText() {
+      const text = source.value;
+      // Primary path: modern Clipboard API
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+          statusEl.textContent = "✅ Texten har kopierats till urklipp.";
+          statusEl.className = "ok";
+          return;
+        }
+      } catch (e) { /* continue to fallback */ }
+
+      // Fallback for older Safari/iPad/Chromebook
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '0';
+        ta.style.left = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+
+        // Ensure selection on some iOS versions
+        const range = document.createRange();
+        range.selectNodeContents(ta);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+
+        const ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        if (ok) {
+          statusEl.textContent = "✅ Texten har kopierats till urklipp.";
+          statusEl.className = "ok";
+        } else {
+          statusEl.textContent = "⚠️ Kunde inte kopiera automatiskt. Markera texten och kopiera manuellt.";
+          statusEl.className = "warn";
+        }
+      } catch (e) {
+        statusEl.textContent = "⚠️ Kopiering misslyckades. Markera texten och kopiera manuellt.";
+        statusEl.className = "err";
+      }
+    }
+
+    copyBtn.addEventListener('click', copyText);
+  </script>
+</body>
+</html>

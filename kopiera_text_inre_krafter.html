@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kopiera text</title>
+  <style>
+    :root { --gap: 16px; }
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:780px;margin:40px auto;padding:0 var(--gap);line-height:1.55}
+    .card{border:1px solid #e5e5e5;border-radius:16px;padding:20px}
+    h1{font-size:1.6rem;margin:0 0 10px}
+    .muted{color:#555}
+    .btn{display:inline-block;padding:12px 18px;border-radius:999px;border:1px solid #ccc;font-weight:600;cursor:pointer;background:#fff}
+    .btn:active{transform:translateY(1px)}
+    textarea{width:100%;min-height:320px;margin-top:12px;padding:12px;border-radius:12px;border:1px solid #ccc;resize:vertical}
+    .row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+    .ok{color:#146c2e}
+    .warn{color:#a36700}
+    .err{color:#b00020}
+  </style>
+</head>
+<body>
+  <h1>Kopiera text</h1>
+  <p class="muted">Tryck på <strong>Kopiera</strong> och klistra sedan in där du vill.</p>
+
+  <div class="card">
+    <div class="row">
+      <button id="copyBtn" class="btn">Kopiera</button>
+      <span id="status" class="muted" role="status" aria-live="polite"></span>
+    </div>
+
+    <label for="source" class="muted" style="display:block;margin-top:12px">Text att kopiera (endast läsbar):</label>
+    <textarea id="source" readonly>
+Här kommer en längre text. Jag vill att du läser den och sedan frågar mig. Jag vill att du först ställer allmänna frågor som testar min förståelse. Ge mig inte svaret direkt, utan ställ ledande frågor om du ser att jag inte förstår. Ställ sedan mer detaljerade frågor. Ställ i slutet frågor som kräver reflektion och tvingar mig att dra slutsatser om det jag just läst. Syftet med quizet är att jag ska lära mig inför ett prov. Ställ en fråga i taget och gå vidare först när jag fått svaret på den frågan rätt. 
+
+ 
+
+Här är texten: 
+
+Jordens inre krafter 
+
+Endogena/Inre krafter: De krafter som formar jorden inifrån, de kommer inifrån jorden. De lyfter upp och bildar nya bergsområden. 
+
+Jordens olika skikt: Jorden består av flera olika lager. Längst inne i mitten är kärnan. Utanför den heta metallkärnan, finns det lager som utgör största delen av vår planet. Det är manteln. Det allra yttersta lagret är jordskorpan. 
+
+Jordskorpan: Jordskorpan är ett tunt lager av massivt berg. Skorpan flyter ovanpå manteln. Jordskorpan är jordklotets yttre skal och består av två olika delar: 
+
+Oceanbottenskorpa – ca 60% av jordskorpan, runt 5-10 km tjock 
+
+Kontinentalskorpa – ca 40% av jordskorpan, runt 35-70 km tjock 
+
+Manteln: Manteln består inte av lika mycket metall som kärnan och den är inte lika varm och den är seg och trögflytande massa av hett berg. Ju närmare jordens mitt desto varmare och högre tryck blir det. Temperaturen gör att magman (flytande sten) rör sig runt i strömmar i manteln. När manteln blir varm rör sig det trögflytande berget uppåt, mot den yttre delen av manteln. Här, närmare jordytan, kyls det av, pressas ut åt sidorna och sjunker ner igen. 
+
+Kärnan: Kärnan består av järn och nickel och delas in i yttre och inre kärnan. Längst inne i kärnan är det jättevarmt. Ungefär 6000 grader Celsius. 
+
+Den yttre kärnan är flytande 
+
+Den inre kärnan är fast då trycket är så högt 
+
+Kontinentalplattor och oceanplattor: Själva jordskorpan är som ett hårt skal av sten runt jorden. Men det är ett skal som är sprucket, uppdelat i stora plattor. Sju riktigt stora och ett tiotal mindre plattor. Vi kallar dem tektoniska plattor. De plattor som är land, brukar kalls för kontinentplattor. De plattor som är havsbotten, kallas för oceanplattor.  
+
+Plattorna rör sig och när de rör sig förändras jordens yta. Det sker både på land och på havsbotten. Plattorna kan krocka med varandra, plattorna kan glida isär, plattorna kan glida längs varandra. 
+
+När de krockar kallas det en konvergerande plattgräns. Det är så här flera av jordens bergskedjor har bildats. Vid dessa plattgränser bildas vulkaner och jordbävningar. 
+
+När de rör sig från varandra kallas det för en divergerande plattgräns. På land, där jordskorpan är tjockare bildas det stora sprickor i jordskorpan, på sådana platser kan det uppstå vulkanutbrott. Det skapar dalgångar med branta sidor, en sprickdal. På havsbotten, där skorpan är tunn, kan en divergerande plattgräns slita isär den, så att det kommer upp magma. Magman svalnar i vattnet, stelnar och bildar en lång rad av undervattensberg: en mittoceanisk rygg. 
+
+De kan röra sig längs med varandra, detta kallas för en omvandlingsgräns. Ibland fastnar plattorna i en omvandlingsgräns i varandra. När de försöker glida längs med varandra ökar trycket och friktionen mellan dem, och sen, plötsligt, bryter de sig fria, och får hela marken att röra sig. Och precis som vid de andra gränserna, uppstår här ofta jordbävningar. 
+
+Berg och Bergskedja kan bildas på olika sätt: 
+
+När vulkaner får utbrott, kan magma välla ut från jordens inre. Då kallar men det för lava. Lavan rinner ut och stelar. Efterhands byggs det på en ny lava och blir högre och högre. Detta kan ske där det finns sprickor i en kontinentalplatta eller där plattor möts och kallas för vulkanberg. Ibland bryter magman inte igenom jordens yta, utan byggs upp under den. Det får berggrunden att bukta sig uppåt och bilda ett kupolformat berg. 
+
+När två plattor på land krockar med varandra, kan berg bildas. Då pressas jordskorpan uppåt och veckas ihop till väldiga bergskedjor, som två mattor som trycks ihop. Vi kallar berg som skapats på det här sättet för veckberg. 
+
+En annan typ av berg kan också bildas på gränsen mellan två plattor eller där det finns en svaghet i jordskorpan – en förkastningslinje. Längs förkastningslinjen spricker jordskorpan, och bitar av den trycks uppåt. Då skapas en horst. 
+
+djuphavsgrav: När en kontinentplatta och en oceanplatta möts, kommer oceanplattan att pressa under kontinentplattan. Där oceanplattan dyker ner bildas en djuphavsgrav. 
+
+Oceanrygg: När oceanplattor glider isär, bildas bergskedjor av magman som tränger upp och stelnar, när det sker under vattnet kallar vi dessa bergskedjor för Oceanryggar. 
+
+Jordbävningar (kallas också skalv):  De kan starta vid plattor som krockar. Skalvet sker ofta cirka 25 kilometer under marken. På marken, rakt ovanför skalvet, ligger jordbävningens mitt. Det kallas epicentrum. Från epicentrum skakar marken med rörelser som kallas seismiska vågor. Hur mycket energi ett jordskalv har mäts med Richterskalan, ju högre siffra, desto kraftigare skalv. 
+
+Hur det påverkar människor och platser: Jordbävningar gör att marken skakar. Hus, broar och vägar kan rasa. Det kan bli farligt att vara inomhus, och många kan bli skadade. 
+
+Hur man kan förbereda sig: 1 - Man bygger hus som tål skakningar. 2 - Man övar på vad man ska göra om en jordbävning händer. 3 - Man kollar vilka områden som är mest riskfyllda. 4 - I vissa länder finns varningssystem, men jordbävningar är svåra att förutsäga. 
+
+Tsunami: Om jordskalvet sker i havet kan det orsaka en stor våg, en tsunami, en jättevåg som kan orsaka mycket skada längst kuster. 
+
+Hur det påverkar människor och platser: En tsunami är en jättestor våg som ofta kommer efter en jordbävning i havet. Den kan översvämma städer, förstöra hus och dränka vägar. Människor som bor nära havet är mest utsatta. 
+
+Hur man kan förbereda sig: 1 - Man har varningssystem som känner av om en tsunami är på väg. 2 - Man bygger höga skyddsmurar vid kusten. 3 - Man övar på att snabbt ta sig till högre mark. 4 - Man sätter upp skyltar som visar vägen till säkra platser. 
+
+Vulkaner och vulkanutbrott:  Vulkaner är också ett resultat av spänningar mellan de tektoniska (litosfäriska) plattorna. Vulkaner kan bildas där plattor glider över varandra, eller ifrån varandra. Långt ner smälter bergarter till magma. Om magman pressas upp till markytan blir det vulkanutbrott. När magman kommer ut kallas den lava. 
+
+Hur det påverkar människor och platser: När en vulkan får ett utbrott kan lava, rök och aska spruta ut. Det kan förstöra hus, skogar och vägar. Människor som bor nära vulkaner kan bli sjuka av röken eller behöva flytta från sina hem. 
+
+Hur man kan förbereda sig: 1 - Forskare övervakar vulkaner för att se om de börjar bli aktiva. 2 - Man gör evakueringsplaner så att folk vet vart de ska ta vägen. 3 - Man bygger inte hus för nära vulkaner. 4 - Man informerar människor om vad de ska göra vid ett utbrott.
+    </textarea>
+  </div>
+
+  <script>
+    const source = document.getElementById('source');
+    const copyBtn = document.getElementById('copyBtn');
+    const statusEl = document.getElementById('status');
+
+    async function copyText() {
+      const text = source.value;
+      // Primary path: modern Clipboard API
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+          statusEl.textContent = "✅ Texten har kopierats till urklipp.";
+          statusEl.className = "ok";
+          return;
+        }
+      } catch (e) { /* continue to fallback */ }
+
+      // Fallback for older Safari/iPad/Chromebook
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '0';
+        ta.style.left = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+
+        // Ensure selection on some iOS versions
+        const range = document.createRange();
+        range.selectNodeContents(ta);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+
+        const ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        if (ok) {
+          statusEl.textContent = "✅ Texten har kopierats till urklipp.";
+          statusEl.className = "ok";
+        } else {
+          statusEl.textContent = "⚠️ Kunde inte kopiera automatiskt. Markera texten och kopiera manuellt.";
+          statusEl.className = "warn";
+        }
+      } catch (e) {
+        statusEl.textContent = "⚠️ Kopiering misslyckades. Markera texten och kopiera manuellt.";
+        statusEl.className = "err";
+      }
+    }
+
+    copyBtn.addEventListener('click', copyText);
+  </script>
+</body>
+</html>
